@@ -1,0 +1,271 @@
+{
+ "source": "HeyGen create_speech (voix « Gaston », fr-FR), horodatage moteur",
+ "duree": 16.709,
+ "mots": [
+  {
+   "mot": "Paris",
+   "debut": 0.256,
+   "fin": 0.64
+  },
+  {
+   "mot": "mille",
+   "debut": 0.853,
+   "fin": 1.067
+  },
+  {
+   "mot": "neuf",
+   "debut": 1.109,
+   "fin": 1.237
+  },
+  {
+   "mot": "cent",
+   "debut": 1.28,
+   "fin": 1.3227
+  },
+  {
+   "mot": "vingt",
+   "debut": 1.365,
+   "fin": 1.451
+  },
+  {
+   "mot": "cinq",
+   "debut": 1.493,
+   "fin": 1.664
+  },
+  {
+   "mot": "Dans",
+   "debut": 2.304,
+   "fin": 2.4747
+  },
+  {
+   "mot": "un",
+   "debut": 2.517,
+   "fin": 2.6027
+  },
+  {
+   "mot": "salon",
+   "debut": 2.645,
+   "fin": 2.816
+  },
+  {
+   "mot": "de",
+   "debut": 2.859,
+   "fin": 2.901
+  },
+  {
+   "mot": "l'hôtel",
+   "debut": 2.944,
+   "fin": 3.2
+  },
+  {
+   "mot": "de",
+   "debut": 3.243,
+   "fin": 3.285
+  },
+  {
+   "mot": "Crillon",
+   "debut": 3.317,
+   "fin": 3.712
+  },
+  {
+   "mot": "des",
+   "debut": 3.925,
+   "fin": 4.053
+  },
+  {
+   "mot": "ferrailleurs",
+   "debut": 4.096,
+   "fin": 4.48
+  },
+  {
+   "mot": "écoutent",
+   "debut": 4.565,
+   "fin": 4.821
+  },
+  {
+   "mot": "un",
+   "debut": 4.864,
+   "fin": 4.907
+  },
+  {
+   "mot": "haut",
+   "debut": 4.949,
+   "fin": 5.12
+  },
+  {
+   "mot": "fonctionnaire",
+   "debut": 5.163,
+   "fin": 5.6747
+  },
+  {
+   "mot": "leur",
+   "debut": 5.803,
+   "fin": 5.888
+  },
+  {
+   "mot": "confier",
+   "debut": 5.931,
+   "fin": 6.272
+  },
+  {
+   "mot": "un",
+   "debut": 6.315,
+   "fin": 6.357
+  },
+  {
+   "mot": "secret",
+   "debut": 6.4,
+   "fin": 6.5707
+  },
+  {
+   "mot": "d'État",
+   "debut": 6.784,
+   "fin": 7.083
+  },
+  {
+   "mot": "la",
+   "debut": 7.211,
+   "fin": 7.296
+  },
+  {
+   "mot": "tour",
+   "debut": 7.339,
+   "fin": 7.467
+  },
+  {
+   "mot": "Eiffel",
+   "debut": 7.52,
+   "fin": 7.733
+  },
+  {
+   "mot": "va",
+   "debut": 7.765,
+   "fin": 7.8507
+  },
+  {
+   "mot": "être",
+   "debut": 7.893,
+   "fin": 7.9787
+  },
+  {
+   "mot": "démolie",
+   "debut": 8.064,
+   "fin": 8.448
+  },
+  {
+   "mot": "et",
+   "debut": 8.704,
+   "fin": 8.96
+  },
+  {
+   "mot": "vendue",
+   "debut": 9.003,
+   "fin": 9.301
+  },
+  {
+   "mot": "au",
+   "debut": 9.344,
+   "fin": 9.429
+  },
+  {
+   "mot": "plus",
+   "debut": 9.472,
+   "fin": 9.6
+  },
+  {
+   "mot": "offrant",
+   "debut": 9.643,
+   "fin": 9.941
+  },
+  {
+   "mot": "Petit",
+   "debut": 10.154,
+   "fin": 10.4526
+  },
+  {
+   "mot": "problème",
+   "debut": 10.495,
+   "fin": 10.8366
+  },
+  {
+   "mot": "cet",
+   "debut": 11.05,
+   "fin": 11.1779
+  },
+  {
+   "mot": "homme",
+   "debut": 11.221,
+   "fin": 11.391
+  },
+  {
+   "mot": "n'est",
+   "debut": 11.434,
+   "fin": 11.6046
+  },
+  {
+   "mot": "pas",
+   "debut": 11.647,
+   "fin": 11.8179
+  },
+  {
+   "mot": "fonctionnaire",
+   "debut": 11.861,
+   "fin": 12.373
+  },
+  {
+   "mot": "Il",
+   "debut": 12.885,
+   "fin": 12.9699
+  },
+  {
+   "mot": "s'appelle",
+   "debut": 13.013,
+   "fin": 13.439
+  },
+  {
+   "mot": "Victor",
+   "debut": 13.567,
+   "fin": 14.0366
+  },
+  {
+   "mot": "Lustig",
+   "debut": 14.101,
+   "fin": 14.62
+  },
+  {
+   "mot": "Et",
+   "debut": 15.018,
+   "fin": 15.146
+  },
+  {
+   "mot": "la",
+   "debut": 15.189,
+   "fin": 15.2739
+  },
+  {
+   "mot": "tour",
+   "debut": 15.317,
+   "fin": 15.445
+  },
+  {
+   "mot": "n'est",
+   "debut": 15.487,
+   "fin": 15.615
+  },
+  {
+   "mot": "pas",
+   "debut": 15.658,
+   "fin": 15.743
+  },
+  {
+   "mot": "à",
+   "debut": 15.786,
+   "fin": 15.9139
+  },
+  {
+   "mot": "vendre",
+   "debut": 15.914,
+   "fin": 16.213
+  }
+ ]
+}

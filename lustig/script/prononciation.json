@@ -1,0 +1,57 @@
+{
+  "description": "Liste de prononciation personnalisée. 'ipa' est envoyé au moteur de synthèse comme dictionnaire de prononciation (mots entiers). 'alias' remplace l'écrit dans le texte avant synthèse quand une graphie suffit. 'attendu_stt' : graphies acceptées lors de la vérification par reconnaissance vocale.",
+  "regles": [
+    {
+      "ecrit": "1925",
+      "alias": "mille neuf cent vingt-cinq",
+      "attendu_stt": [
+        "1925",
+        "mille neuf cent vingt-cinq",
+        "mil neuf cent vingt-cinq"
+      ],
+      "note": "année lue en entier, pas « dix-neuf cent vingt-cinq »"
+    },
+    {
+      "ecrit": "Lustig",
+      "ipa": "/lys.tiɡ/",
+      "attendu_stt": [
+        "Lustig",
+        "Lustigue"
+      ],
+      "note": "g final prononcé"
+    },
+    {
+      "ecrit": "Crillon",
+      "attendu_stt": [
+        "Crillon",
+        "Criyon"
+      ],
+      "note": "ll mouillé [kʁi.jɔ̃]. Le dictionnaire IPA /kʁi.jɔ̃/ donnait « Crayon »/« Crion » à la vérification (prise 1) : remplacé par un alias.",
+      "alias": "Criyon"
+    },
+    {
+      "ecrit": "Eiffel",
+      "ipa": "/ɛ.fɛl/",
+      "attendu_stt": [
+        "Eiffel"
+      ],
+      "note": ""
+    },
+    {
+      "ecrit": "Collins",
+      "ipa": "/kɔ.lins/",
+      "attendu_stt": [
+        "Collins"
+      ],
+      "note": "Dan Collins, complice (pour la suite)"
+    },
+    {
+      "ecrit": "Poisson",
+      "ipa": "/pwa.sɔ̃/",
+      "attendu_stt": [
+        "Poisson"
+      ],
+      "note": "André Poisson, ferrailleur dupé (pour la suite)"
+    }
+  ]
+}

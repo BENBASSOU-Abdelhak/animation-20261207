@@ -1,0 +1,7 @@
+file 'shots/P1_paris_nuit.mov'
+file 'shots/P2_salon.mov'
+file 'shots/P3_secret.mov'
+file 'shots/P4_plan_tour.mov'
+file 'shots/P5_probleme.mov'
+file 'shots/P6_nom.mov'
+file 'shots/P7_titre.mov'

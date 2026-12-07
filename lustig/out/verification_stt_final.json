@@ -1,0 +1,385 @@
+{
+ "modele_stt": "whisper-medium (faster-whisper, CPU int8)",
+ "langue_detectee": "fr",
+ "transcription": "Paris 1925. Dans un salon de l'hôtel de Crayon, des ferrailleurs écoutent un haut fonctionnaire leur confier un secret d'état, la tour Eiffel va être démoli et vendue aux plus offrants. Petit problème, cet homme n'est pas fonctionnaire, il s'appelle Victor Lustig et la tour n'est pas à vendre.",
+ "taux_erreur_mots": 0.0816,
+ "ecarts": [
+  [
+   "crillon",
+   "crayon"
+  ],
+  [
+   "démolie",
+   "démoli"
+  ],
+  [
+   "au",
+   "aux"
+  ],
+  [
+   "offrant",
+   "offrants"
+  ]
+ ],
+ "noms": [
+  {
+   "ecrit": "1925",
+   "attendu": [
+    "1925",
+    "mille neuf cent vingt-cinq",
+    "mil neuf cent vingt-cinq"
+   ],
+   "retrouve": true
+  },
+  {
+   "ecrit": "Lustig",
+   "attendu": [
+    "Lustig",
+    "Lustigue"
+   ],
+   "retrouve": true
+  },
+  {
+   "ecrit": "Crillon",
+   "attendu": [
+    "Crillon",
+    "Criyon"
+   ],
+   "retrouve": false
+  },
+  {
+   "ecrit": "Eiffel",
+   "attendu": [
+    "Eiffel"
+   ],
+   "retrouve": true
+  }
+ ],
+ "mots": [
+  {
+   "mot": "Paris",
+   "debut": 2.28,
+   "fin": 2.68,
+   "proba": 0.592
+  },
+  {
+   "mot": "1925.",
+   "debut": 2.68,
+   "fin": 3.08,
+   "proba": 0.586
+  },
+  {
+   "mot": "Dans",
+   "debut": 3.6,
+   "fin": 3.62,
+   "proba": 0.991
+  },
+  {
+   "mot": "un",
+   "debut": 3.62,
+   "fin": 3.8,
+   "proba": 0.999
+  },
+  {
+   "mot": "salon",
+   "debut": 3.8,
+   "fin": 3.98,
+   "proba": 0.997
+  },
+  {
+   "mot": "de",
+   "debut": 3.98,
+   "fin": 4.12,
+   "proba": 0.992
+  },
+  {
+   "mot": "l",
+   "debut": 4.12,
+   "fin": 4.2,
+   "proba": 0.996
+  },
+  {
+   "mot": "'hôtel",
+   "debut": 4.2,
+   "fin": 4.38,
+   "proba": 0.944
+  },
+  {
+   "mot": "de",
+   "debut": 4.38,
+   "fin": 4.58,
+   "proba": 0.995
+  },
+  {
+   "mot": "Crayon,",
+   "debut": 4.58,
+   "fin": 5.06,
+   "proba": 0.836
+  },
+  {
+   "mot": "des",
+   "debut": 5.26,
+   "fin": 5.38,
+   "proba": 0.985
+  },
+  {
+   "mot": "ferrailleurs",
+   "debut": 5.38,
+   "fin": 5.68,
+   "proba": 0.873
+  },
+  {
+   "mot": "écoutent",
+   "debut": 5.68,
+   "fin": 6.06,
+   "proba": 0.975
+  },
+  {
+   "mot": "un",
+   "debut": 6.06,
+   "fin": 6.2,
+   "proba": 0.993
+  },
+  {
+   "mot": "haut",
+   "debut": 6.2,
+   "fin": 6.3,
+   "proba": 0.983
+  },
+  {
+   "mot": "fonctionnaire",
+   "debut": 6.3,
+   "fin": 6.9,
+   "proba": 0.943
+  },
+  {
+   "mot": "leur",
+   "debut": 6.9,
+   "fin": 7.12,
+   "proba": 0.996
+  },
+  {
+   "mot": "confier",
+   "debut": 7.12,
+   "fin": 7.42,
+   "proba": 0.995
+  },
+  {
+   "mot": "un",
+   "debut": 7.42,
+   "fin": 7.7,
+   "proba": 0.998
+  },
+  {
+   "mot": "secret",
+   "debut": 7.7,
+   "fin": 7.9,
+   "proba": 0.97
+  },
+  {
+   "mot": "d",
+   "debut": 7.9,
+   "fin": 8.06,
+   "proba": 0.996
+  },
+  {
+   "mot": "'état,",
+   "debut": 8.06,
+   "fin": 8.26,
+   "proba": 0.932
+  },
+  {
+   "mot": "la",
+   "debut": 8.52,
+   "fin": 8.58,
+   "proba": 0.883
+  },
+  {
+   "mot": "tour",
+   "debut": 8.58,
+   "fin": 8.78,
+   "proba": 0.552
+  },
+  {
+   "mot": "Eiffel",
+   "debut": 8.78,
+   "fin": 9.0,
+   "proba": 0.979
+  },
+  {
+   "mot": "va",
+   "debut": 9.0,
+   "fin": 9.14,
+   "proba": 0.988
+  },
+  {
+   "mot": "être",
+   "debut": 9.14,
+   "fin": 9.38,
+   "proba": 0.998
+  },
+  {
+   "mot": "démoli",
+   "debut": 9.38,
+   "fin": 9.9,
+   "proba": 0.773
+  },
+  {
+   "mot": "et",
+   "debut": 9.9,
+   "fin": 10.28,
+   "proba": 0.857
+  },
+  {
+   "mot": "vendue",
+   "debut": 10.28,
+   "fin": 10.62,
+   "proba": 0.933
+  },
+  {
+   "mot": "aux",
+   "debut": 10.62,
+   "fin": 10.76,
+   "proba": 0.85
+  },
+  {
+   "mot": "plus",
+   "debut": 10.76,
+   "fin": 10.94,
+   "proba": 0.989
+  },
+  {
+   "mot": "offrants.",
+   "debut": 10.94,
+   "fin": 11.34,
+   "proba": 0.792
+  },
+  {
+   "mot": "Petit",
+   "debut": 11.82,
+   "fin": 12.02,
+   "proba": 0.995
+  },
+  {
+   "mot": "problème,",
+   "debut": 12.02,
+   "fin": 12.32,
+   "proba": 0.999
+  },
+  {
+   "mot": "cet",
+   "debut": 12.54,
+   "fin": 12.62,
+   "proba": 0.993
+  },
+  {
+   "mot": "homme",
+   "debut": 12.62,
+   "fin": 12.78,
+   "proba": 0.997
+  },
+  {
+   "mot": "n",
+   "debut": 12.78,
+   "fin": 12.92,
+   "proba": 0.995
+  },
+  {
+   "mot": "'est",
+   "debut": 12.92,
+   "fin": 12.96,
+   "proba": 1.0
+  },
+  {
+   "mot": "pas",
+   "debut": 12.96,
+   "fin": 13.08,
+   "proba": 0.999
+  },
+  {
+   "mot": "fonctionnaire,",
+   "debut": 13.08,
+   "fin": 13.66,
+   "proba": 0.998
+  },
+  {
+   "mot": "il",
+   "debut": 13.98,
+   "fin": 14.02,
+   "proba": 0.985
+  },
+  {
+   "mot": "s",
+   "debut": 14.02,
+   "fin": 14.2,
+   "proba": 1.0
+  },
+  {
+   "mot": "'appelle",
+   "debut": 14.2,
+   "fin": 14.4,
+   "proba": 0.999
+  },
+  {
+   "mot": "Victor",
+   "debut": 14.4,
+   "fin": 14.8,
+   "proba": 0.953
+  },
+  {
+   "mot": "Lustig",
+   "debut": 14.8,
+   "fin": 15.32,
+   "proba": 0.979
+  },
+  {
+   "mot": "et",
+   "debut": 15.32,
+   "fin": 15.78,
+   "proba": 0.413
+  },
+  {
+   "mot": "la",
+   "debut": 15.78,
+   "fin": 15.98,
+   "proba": 0.994
+  },
+  {
+   "mot": "tour",
+   "debut": 15.98,
+   "fin": 16.06,
+   "proba": 0.948
+  },
+  {
+   "mot": "n",
+   "debut": 16.06,
+   "fin": 16.18,
+   "proba": 0.999
+  },
+  {
+   "mot": "'est",
+   "debut": 16.18,
+   "fin": 16.26,
+   "proba": 0.999
+  },
+  {
+   "mot": "pas",
+   "debut": 16.26,
+   "fin": 16.4,
+   "proba": 1.0
+  },
+  {
+   "mot": "à",
+   "debut": 16.4,
+   "fin": 16.5,
+   "proba": 0.995
+  },
+  {
+   "mot": "vendre.",
+   "debut": 16.5,
+   "fin": 16.92,
+   "proba": 1.0
+  }
+ ],
+ "verdict": "À REVOIR"
+}

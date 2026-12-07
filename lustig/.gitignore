@@ -1,0 +1,4 @@
+render/shots/
+render/apercus/
+audio/gen/*.wav
+__pycache__/
